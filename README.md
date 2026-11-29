@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/ishandas994-cloud/leetcode/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/ishandas994-cloud/leetcode/tree/master/0463-island-perimeter) |
 | [0486-predict-the-winner](https://github.com/ishandas994-cloud/leetcode/tree/master/0486-predict-the-winner) |
+| [0542-01-matrix](https://github.com/ishandas994-cloud/leetcode/tree/master/0542-01-matrix) |
 | [0690-employee-importance](https://github.com/ishandas994-cloud/leetcode/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/ishandas994-cloud/leetcode/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/ishandas994-cloud/leetcode/tree/master/0835-image-overlap) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/ishandas994-cloud/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/ishandas994-cloud/leetcode/tree/master/0115-distinct-subsequences) |
 | [0486-predict-the-winner](https://github.com/ishandas994-cloud/leetcode/tree/master/0486-predict-the-winner) |
+| [0542-01-matrix](https://github.com/ishandas994-cloud/leetcode/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/ishandas994-cloud/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ishandas994-cloud/leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/ishandas994-cloud/leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/ishandas994-cloud/leetcode/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/ishandas994-cloud/leetcode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/ishandas994-cloud/leetcode/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/ishandas994-cloud/leetcode/tree/master/0835-image-overlap) |
 | [0892-surface-area-of-3d-shapes](https://github.com/ishandas994-cloud/leetcode/tree/master/0892-surface-area-of-3d-shapes) |
@@ -420,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/ishandas994-cloud/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0210-course-schedule-ii) |
 | [0463-island-perimeter](https://github.com/ishandas994-cloud/leetcode/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/ishandas994-cloud/leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ishandas994-cloud/leetcode/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/ishandas994-cloud/leetcode/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/ishandas994-cloud/leetcode/tree/master/0690-employee-importance) |
