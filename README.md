@@ -378,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/ishandas994-cloud/leetcode/tree/master/0735-asteroid-collision) |
 | [0856-score-of-parentheses](https://github.com/ishandas994-cloud/leetcode/tree/master/0856-score-of-parentheses) |
 | [0897-increasing-order-search-tree](https://github.com/ishandas994-cloud/leetcode/tree/master/0897-increasing-order-search-tree) |
+| [0901-online-stock-span](https://github.com/ishandas994-cloud/leetcode/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/ishandas994-cloud/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ishandas994-cloud/leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -389,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0402-remove-k-digits](https://github.com/ishandas994-cloud/leetcode/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/ishandas994-cloud/leetcode/tree/master/0901-online-stock-span) |
 ## Tree
 |  |
 | ------- |
@@ -584,4 +586,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ishandas994-cloud/leetcode/tree/master/0141-linked-list-cycle) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ishandas994-cloud/leetcode/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ishandas994-cloud/leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
