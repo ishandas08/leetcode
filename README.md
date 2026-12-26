@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ishandas994-cloud/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0090-subsets-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/ishandas994-cloud/leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/ishandas994-cloud/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/ishandas994-cloud/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0137-single-number-ii) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/ishandas994-cloud/leetcode/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/ishandas994-cloud/leetcode/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/ishandas994-cloud/leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0198-house-robber](https://github.com/ishandas994-cloud/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0213-house-robber-ii) |
 | [0403-frog-jump](https://github.com/ishandas994-cloud/leetcode/tree/master/0403-frog-jump) |
