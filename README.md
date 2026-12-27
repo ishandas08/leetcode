@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ishandas994-cloud/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0055-jump-game](https://github.com/ishandas994-cloud/leetcode/tree/master/0055-jump-game) |
 | [0090-subsets-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/ishandas994-cloud/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/ishandas994-cloud/leetcode/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/ishandas994-cloud/leetcode/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/ishandas994-cloud/leetcode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/ishandas994-cloud/leetcode/tree/master/0605-can-place-flowers) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ishandas994-cloud/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/ishandas994-cloud/leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/ishandas994-cloud/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ishandas994-cloud/leetcode/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/ishandas994-cloud/leetcode/tree/master/0115-distinct-subsequences) |
