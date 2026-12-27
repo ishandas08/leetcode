@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/ishandas994-cloud/leetcode/tree/master/0486-predict-the-winner) |
 | [0503-next-greater-element-ii](https://github.com/ishandas994-cloud/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/ishandas994-cloud/leetcode/tree/master/0542-01-matrix) |
+| [0605-can-place-flowers](https://github.com/ishandas994-cloud/leetcode/tree/master/0605-can-place-flowers) |
 | [0630-course-schedule-iii](https://github.com/ishandas994-cloud/leetcode/tree/master/0630-course-schedule-iii) |
 | [0690-employee-importance](https://github.com/ishandas994-cloud/leetcode/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/ishandas994-cloud/leetcode/tree/master/0733-flood-fill) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0402-remove-k-digits](https://github.com/ishandas994-cloud/leetcode/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/ishandas994-cloud/leetcode/tree/master/0455-assign-cookies) |
+| [0605-can-place-flowers](https://github.com/ishandas994-cloud/leetcode/tree/master/0605-can-place-flowers) |
 | [0630-course-schedule-iii](https://github.com/ishandas994-cloud/leetcode/tree/master/0630-course-schedule-iii) |
 | [0678-valid-parenthesis-string](https://github.com/ishandas994-cloud/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/ishandas994-cloud/leetcode/tree/master/0767-reorganize-string) |
